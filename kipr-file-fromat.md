@@ -1,4 +1,4 @@
-# **0 DISCLAIMER**
+# **1 DISCLAIMER**
 This specification is authors own interpretation:  
 * it is incomplete
 * it can be incorrect or contain errors
@@ -12,7 +12,7 @@ Use at your own risk. The author cannot be  held accountable for any damages cau
 All UINT values below are big endian
 ## 2.2 Base structure
     <kipr file> = <file header>,  
-                  {<chunk>}; (* a *)
+                  {<chunk>};
                
 ## 2.3 File header
     <file header> = ("MThd" | "KThd"), (* file ID; in hex (0x4D, 0x54, 0x68, 0x64) | (0x4B, 0x54, 0x68, 0x64) *)
