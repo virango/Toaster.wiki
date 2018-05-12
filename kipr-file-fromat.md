@@ -48,6 +48,6 @@ Notes:
         * the first byte holds the upper 7 bites of the value
         * the second holds byte the lower 7 bits of the value
         * value range is: 128 (raw value 0x8100) ... 16383 (raw value 0x8FFF)
-    *  if this bit not is set the field is 1 byte
+    *  if this bit is not set the field is 1 byte
         * the value is 7 bytes wide
         * range is 0 ... 127
